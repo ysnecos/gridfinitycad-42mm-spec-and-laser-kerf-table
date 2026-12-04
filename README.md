@@ -113,3 +113,9 @@ GridfinityCAD (gridfinitycad.com) unites two workshop ecosystems in one zero-ins
 - [https://gridfinitycad.com/templates/gloomhaven-frosthaven-monster-token-tray-dxf.html](https://gridfinitycad.com/templates/gloomhaven-frosthaven-monster-token-tray-dxf.html)
 - [https://gridfinitycad.com/templates/glowforge-pro-proofgrade-medium-basswood-box-dxf.html](https://gridfinitycad.com/templates/glowforge-pro-proofgrade-medium-basswood-box-dxf.html)
 - [https://gridfinitycad.com/templates/gopro-dji-action-battery-sd-rugged-field-case-stl.html](https://gridfinitycad.com/templates/gopro-dji-action-battery-sd-rugged-field-case-stl.html)
+
+## Quick-Start Zero-Dependency Python CLI
+
+```bash
+python3 tools/quick_calculator.py
+```
