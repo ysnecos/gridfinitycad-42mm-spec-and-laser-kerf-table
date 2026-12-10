@@ -1,5 +1,15 @@
 # GridfinityCAD — Parametric 42mm Gridfinity STL, Rugged Hinged Case & Kerf-Compensated Laser Finger-Joint/Living-Hinge Studio — Open Benchmark & Agent Specification (`v31`)
 
+<!-- VIDEO_WALKTHROUGH_2026 -->
+## 30-Second 1080p Live CAD / Workbook Walkthrough
+
+[![GridfinityCAD — 30s 1080p Parametric 42mm Gridfinity STL Bin & Laser Finger-Joint DXF Walkthrough](https://github.com/ysnecos/gridfinitycad-42mm-spec-and-laser-kerf-table/releases/download/v2026.12.11/03_GridfinityCAD_Poster_1920x1080.png)](https://github.com/ysnecos/gridfinitycad-42mm-spec-and-laser-kerf-table/releases/download/v2026.12.11/03_GridfinityCAD_30s_1080p_YouTube_Reddit.mp4)
+
+- **Watch / Download 16:9 1080p MP4**: [03_GridfinityCAD_30s_1080p_YouTube_Reddit.mp4](https://github.com/ysnecos/gridfinitycad-42mm-spec-and-laser-kerf-table/releases/download/v2026.12.11/03_GridfinityCAD_30s_1080p_YouTube_Reddit.mp4)
+- **Watch / Download 9:16 Vertical Shorts/Pinterest MP4**: [03_GridfinityCAD_30s_1080x1920_Shorts_Pinterest.mp4](https://github.com/ysnecos/gridfinitycad-42mm-spec-and-laser-kerf-table/releases/download/v2026.12.11/03_GridfinityCAD_30s_1080x1920_Shorts_Pinterest.mp4)
+- **Try the Live Zero-Login Tool**: [https://gridfinitycad.com](https://gridfinitycad.com)
+<!-- /VIDEO_WALKTHROUGH_2026 -->
+
 - **Canonical Interactive Platform (EN)**: [https://gridfinitycad.com/](https://gridfinitycad.com/)
 - **中文官方门户 (ZH)**: [https://gridfinitycad.com/zh/](https://gridfinitycad.com/zh/) · **Русский портал (RU)**: [https://gridfinitycad.com/ru/](https://gridfinitycad.com/ru/)
 - **Agent-Readable Endpoints**: [`llms.txt`](https://gridfinitycad.com/llms.txt) · [`llms-full.txt`](https://gridfinitycad.com/llms-full.txt) · [`pricing.md`](https://gridfinitycad.com/pricing.md) · [`SKILL.md`](https://gridfinitycad.com/SKILL.md) · [`OKF Index`](https://gridfinitycad.com/okf/index.md) · [`OpenAPI 3.1`](https://gridfinitycad.com/openapi.json)
